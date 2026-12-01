@@ -8,35 +8,62 @@ on Intel/AMD and ARM.
 **[Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)** · Install on
 [macOS](INSTALL-macOS.md), [Windows](INSTALL-Windows.md) or [Linux](INSTALL-Linux.md) · [Licence](LICENCE.txt)
 
-![A copper model's grade shells, drillholes, a fault and see-through terrain in one 3D view](screenshots/overview.png)
+![A joint inversion's density model with its high-density shell, drillholes coloured by geology and three seismic lines in one 3D view](screenshots/overview.png)
 
-*The pictures show made-up data, apart from the Grand Canyon.*
+*The pictures show the Vulcan project in South Australia (a joint inversion, drillholes and seismic), apart from the Grand Canyon.*
 
 ## What it does
 
 ### Drillholes, models and sections
 
-![Drillholes with grade logs over a slice of the alteration model, beside a section tile through both](screenshots/drillholes.png)
+![Drillholes coloured by their logged geology over a slice of the density model, beside a section tile through both](screenshots/drillholes.png)
 
 - Drillholes from collar, survey and interval CSVs, with checks before the import: tubes coloured by any column, logs beside
   the hole, labels, filters, queries, composites and intercepts.
 - Tensor and octree block models: slices you drag by their label, class shells, masks and thresholds.
 - Sections drawn on a map: a live tile showing holes, models and surfaces along the line.
 
+### Geological models from rules
+
+![A geological model built from the logged holes: its history of units in the panel, the model cut open beside it](screenshots/geomodel.png)
+
+- **Data › Geological models › New geological model…** suggests a model from what the project holds: the map's units,
+  bedding measurements, logged drillholes, faults and the ground.
+- You write the geological history, youngest at the top: series of units with eroding or onlapping bases, faults that move
+  everything older (dip, throw, offset), and a weathering rule. The rules turn the labels into the constraints the model
+  must honour.
+- Each series is a smooth field fitted to its data by a small neural network; faults learn their throw as it fits.
+  Build climbs a ladder (a prior, then the map, the events, then the drilling), so you can see what each kind of data
+  changes.
+- The result is a block model of units, a field per series and a surface for every boundary and fault, rebuilt in place.
+  It says how many of the labelled points it honours. **Compare** sets two models side by side, cell by cell.
+
+### Deep time
+
+![The Vulcan project's place on Müller et al. 2022's globe at 150 Ma, with seafloor age, plate boundaries and plate motion, beside its column and the time bar](screenshots/deeptime.png)
+
+- **View › Deep time** shows where your project was at any age: a globe or world map of the plates, its plate, latitude,
+  which way north pointed, the nearest plate boundary and how fast it was moving.
+- A time bar in millions of years with the geological periods; play it, step it or drag it.
+- Plate boundaries by type, with teeth on subduction zones, plate motion arrows (inside deforming zones too), seafloor age
+  from Müller et al. 2022's age grids, and PALEOMAP's elevation maps of the time.
+- Plate models: Müller et al. 2022 (the default), Müller et al. 2019, Merdith et al. 2021, Cao et al. 2024 and PALEOMAP,
+  each downloaded once when you turn it on.
+- **Show this age in the views** fades the project's mapped units by the clock: units laid down later are faint, those
+  being laid down half faded, and the map's navigation box adds a north arrow for then.
+
 ### Grids, surfaces and points
 
-![The Layers panel with a magnetics grid's colour settings open, a 3D view and a map](screenshots/layers.png)
+![The Layers panel with a magnetics grid's colour settings open, the grid lifted by its values in 3D and its tilt on a map](screenshots/layers.png)
 
 - Several linked 3D views, maps and sections at once. Each can show the same layer in its own way.
 - Over 100 colour maps, histogram ranges, equal-area and log stretches, classes and categories.
 - Grids lifted by their values, or by terrain; smoothing and upward continuation.
 - Scattered points drawn as a surface: natural neighbour, inverse distance, triangles, Voronoi cells or hexagons.
 
-![Soil samples drawn as a smooth surface, lifted and coloured by copper](screenshots/soil.png)
-
 ### Seismic
 
-![A 2D seismic line in 3D, on a map and in its own section](screenshots/seismic.png)
+![Three 2D seismic lines in depth with drillholes, over a slice of the density model](screenshots/seismic.png)
 
 - SEG-Y 2D lines and 3D volumes, with guesses you can check for the headers, and volumes larger than memory.
 - Gain, clip, polarity and wiggles; inline, crossline and time slices; depth conversion by a velocity model.
@@ -76,4 +103,6 @@ agree to its [licence](LICENCE.txt).
 <sub>Terrain in the Grand Canyon picture: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space
 GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. Imagery:
 [EOxCloudless](https://cloudless.eox.at) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016),
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</sub>
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Deep time: plates and seafloor age, Müller et al. 2022
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); timescale, ICS International Chronostratigraphic Chart
+v2023/09.</sub>
