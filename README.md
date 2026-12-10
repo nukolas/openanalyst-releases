@@ -32,11 +32,12 @@ on Intel/AMD and ARM.
 - You write the geological history, youngest at the top: series of units with eroding or onlapping bases, faults that move
   everything older (dip, throw, offset), and a weathering rule. The rules turn the labels into the constraints the model
   must honour.
-- Each series is a smooth field fitted to its data by a small neural network; faults learn their throw as it fits.
-  Build climbs a ladder (a prior, then the map, the events, then the drilling), so you can see what each kind of data
-  changes.
+- Each series is a smooth field fitted to its data by a small neural network; each fault's throw is fitted at the same
+  time. Build runs in four steps (a prior, then the map, the events, then the drilling); each step adds one kind of data,
+  so you can see what it changes.
 - The result is a block model of units, a field per series and a surface for every boundary and fault, rebuilt in place.
-  It says how many of the labelled points it honours. **Compare** sets two models side by side, cell by cell.
+  It says how many of the labelled points it honours. **Compare** checks two models cell by cell: the share of cells in
+  the same unit, overall and for each unit.
 
 ### Deep time
 
@@ -65,7 +66,8 @@ on Intel/AMD and ARM.
 
 ![Three 2D seismic lines in depth with drillholes, over a slice of the density model](screenshots/seismic.png)
 
-- SEG-Y 2D lines and 3D volumes, with guesses you can check for the headers, and volumes larger than memory.
+- SEG-Y 2D lines and 3D volumes, including volumes larger than memory. The app guesses where each header value is and
+  shows its guesses for you to check before the import.
 - Gain, clip, polarity and wiggles; inline, crossline and time slices; depth conversion by a velocity model.
 
 ### Maps, imagery and terrain from the web
@@ -77,10 +79,10 @@ on Intel/AMD and ARM.
 - Live geology maps you can click to ask what is there.
 - Large georeferenced pictures, draped on terrain, sections and models.
 
-### And
+### Also
 
 - **Uncertainty:** posterior draws of a model played as an animation, with averages, spreads, probabilities and their boundaries.
-- **Lighting:** studio or torch light, shadows and fog, for reading shape.
+- **Lighting:** studio or torch light, shadows and fog, so the shape of surfaces and models is easy to see.
 - **Formats:** `.geoh5`, CSV, GeoTIFF, ASCII grids, shapefile, GeoPackage, GeoJSON, KML, DXF, OBJ, UBC meshes and models, GOCAD,
   SEG-Y, and QGIS projects with their styles. Many can be saved back out.
 - **Coordinates:** data in another system is converted as it is imported; a whole project can be reprojected.
