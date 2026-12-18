@@ -12,6 +12,14 @@ on Intel/AMD and ARM.
 
 *The pictures show the Vulcan project in South Australia (a joint inversion, drillholes and seismic), apart from the Grand Canyon.*
 
+## New in 0.2.11
+
+**Slice pills stay put.** Each slice's pill has one spot on its slice. Panning or turning the view carries it with its
+slice; only a zoom that pushes it out of the view moves it, onto the part of the slice still in view, and zooming back out
+brings it home. A pill shows just its letter until the pointer is on it, and only the pill under the pointer opens.
+
+![A model's three slices with their pills: a pan carries them with the slices, a zoom in moves them onto the slices in view, and zooming out brings them home](screenshots/demo_pills.webp)
+
 ## New in 0.2.10
 
 **Release notes with demo clips.** When an update is ready, the app lists each new feature with a short looping clip of
