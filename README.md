@@ -12,6 +12,14 @@ on Intel/AMD and ARM.
 
 *The pictures show the Vulcan project in South Australia (a joint inversion, drillholes and seismic), apart from the Grand Canyon.*
 
+## New in 0.2.10
+
+**Release notes with demo clips.** When an update is ready, the app lists each new feature with a short looping clip of
+it, what it does and where to find it; click a clip to enlarge it. An update that skips versions lists what is new in each
+of them, and the first start of a new version shows the same list as *What's new*.
+
+![What's new in 0.2.10: each feature of 0.2.10 and 0.2.9 with its clip, one enlarged and made small again](screenshots/demo_update_panel.webp)
+
 ## New in 0.2.9
 
 **Relief basemaps.** Add web layer now starts on *Relief*: the ground's heights drawn by the app in the deep time view's
@@ -29,6 +37,8 @@ PALEOMAP's maps as the clock moves, from Pangaea to today.
 the others, and Link slices moves every model's slices together. Slice labels are now small ring chips with the slice's
 letter; point at one to see where it is.
 
+![A model's three slices with ring chips; the level slice's chip opens when it is selected and reads its elevation as it moves down](screenshots/demo_chips.webp)
+
 ![Two block models in two views: a level slice dragged down in one, the other model's slice following; then both cameras turning together](screenshots/demo_links.webp)
 
 **Zone check.** New ▾ › Zone check shows the UTM zones and latitude bands on a globe, with your project placed by each
@@ -39,6 +49,8 @@ zone of a datum, so you can see which zone puts the data in the right place, and
 **Each view colours by its own dataset.** Show the same model by density in one view and by susceptibility in the next:
 Colour by now changes only the view you opened the settings from, and the row says which. *Use in every view* copies it
 to the rest.
+
+![One density model in two views: view 2's settings change its Colour by to the density's uncertainty, view 1 keeps density, then Use in every view](screenshots/demo_colour_by.webp)
 
 ## What it does
 
