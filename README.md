@@ -12,6 +12,34 @@ on Intel/AMD and ARM.
 
 *The pictures show the Vulcan project in South Australia (a joint inversion, drillholes and seismic), apart from the Grand Canyon.*
 
+## New in 0.2.9
+
+**Relief basemaps.** Add web layer now starts on *Relief*: the ground's heights drawn by the app in the deep time view's
+sea and land colours, shaded from the north-west. *Colour heights* and *Quiet dark* colour the same heights another way.
+OpenTopoMap, Geoscience Australia's National Base Map and NASA's Blue Marble relief are new too.
+
+![The same project over Relief, Colour heights, Quiet dark, OpenTopoMap, the GA National Base Map and NASA Blue Marble relief](screenshots/demo_basemaps.webp)
+
+**Deep time's elevation as relief.** Elevation then uses the same colours and shading, and blends smoothly between
+PALEOMAP's maps as the clock moves, from Pangaea to today.
+
+![The world map from 250 million years ago to today, the land's height and the sea's depth shaded, the project's path in blue](screenshots/demo_deep_time.webp)
+
+**Link view and Link slices on every view.** Two buttons on each view's dock: Link view moves a view's camera with
+the others, and Link slices moves every model's slices together. Slice labels are now small ring chips with the slice's
+letter; point at one to see where it is.
+
+![Two block models in two views: a level slice dragged down in one, the other model's slice following; then both cameras turning together](screenshots/demo_links.webp)
+
+**Zone check.** New ▾ › Zone check shows the UTM zones and latitude bands on a globe, with your project placed by each
+zone of a datum, so you can see which zone puts the data in the right place, and set it in one click.
+
+![The zone check: the project's footprint placed by zones 53, 54 and 55 of GDA2020 on the globe](screenshots/demo_zones.webp)
+
+**Each view colours by its own dataset.** Show the same model by density in one view and by susceptibility in the next:
+Colour by now changes only the view you opened the settings from, and the row says which. *Use in every view* copies it
+to the rest.
+
 ## What it does
 
 ### Drillholes, models and sections
@@ -47,7 +75,7 @@ on Intel/AMD and ARM.
   which way north pointed, the nearest plate boundary and how fast it was moving.
 - A time bar in millions of years with the geological periods; play it, step it or drag it.
 - Plate boundaries by type, with teeth on subduction zones, plate motion arrows (inside deforming zones too), seafloor age
-  from Müller et al. 2022's age grids, and PALEOMAP's elevation maps of the time.
+  from Müller et al. 2022's age grids, and PALEOMAP's elevation maps of the time, shaded and blended between ages.
 - Plate models: Müller et al. 2022 (the default), Müller et al. 2019, Merdith et al. 2021, Cao et al. 2024 and PALEOMAP,
   each downloaded once when you turn it on.
 - **Show this age in the views** fades the project's mapped units by the clock: units laid down later are faint, those
@@ -74,6 +102,8 @@ on Intel/AMD and ARM.
 
 ![Satellite imagery draped on the Grand Canyon's terrain](screenshots/web.png)
 
+- Basemaps under your data: Relief, drawn by the app from open terrain heights in three colourings, OpenStreetMap,
+  OpenTopoMap, Geoscience Australia's National Base Map, NASA's Blue Marble and Sentinel-2 imagery.
 - Terrain, satellite imagery, geological maps, magnetics, gravity, earthquakes and published 3D models from open sources, each
   shown with its licence and credit.
 - Live geology maps you can click to ask what is there.
@@ -107,4 +137,9 @@ GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rig
 [EOxCloudless](https://cloudless.eox.at) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016),
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Deep time: plates and seafloor age, Müller et al. 2022
 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); timescale, ICS International Chronostratigraphic Chart
-v2023/09.</sub>
+v2023/09. The 0.2.9 animations show invented projects. Basemaps: Terrain Tiles by Tilezen (registry.opendata.aws/terrain-tiles;
+its sources include © Commonwealth of Australia (Geoscience Australia) 2017, SRTM and GMTED2010 courtesy of the U.S. Geological
+Survey, and ETOPO1 courtesy of NOAA NCEI); map data © OpenStreetMap contributors, SRTM, map style © OpenTopoMap
+(CC BY-SA); © Commonwealth of Australia (Geoscience Australia), CC BY 4.0; NASA Blue Marble, served by NASA EOSDIS GIBS.
+Deep time: PALEOMAP plates (Scotese 2016) and PaleoDEMs (Scotese & Wright 2018), CC BY 4.0. Zone check land: Natural
+Earth (public domain).</sub>
