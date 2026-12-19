@@ -1,0 +1,85 @@
+# What's new in OpenAnalyst-beta
+
+[Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
+
+- [0.2.12](#new-in-0212): smoother on slower computers; asks for a missing coordinate system
+- [0.2.11](#new-in-0211): slice pills stay put
+- [0.2.10](#new-in-0210): release notes with demo clips
+- [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.12
+
+**Smoother on slower computers.** When the graphics card can't keep up while a 3D view moves, shadows, occlusion and
+the like drop out, and on a slow card the view draws fewer pixels, until it stops; then it draws in full again. A fast
+computer never steps down. The level a computer settles at is remembered for its graphics card, so the next session
+starts there. *File › Settings › Lighting › Quality.*
+
+**Asks for a missing coordinate system.** A project with coordinates and no coordinate system now asks for one when it
+opens or when something is added to it. It offers what the data suggests first: the system an object's file names,
+WGS 84 for longitude and latitude, or the zone check on a globe when the coordinates look like a UTM zone. *Not now*
+leaves it until the project is opened again.
+
+![The question on three projects: an object's file names the system, coordinates in degrees, and a UTM-like zone to check on a globe](screenshots/demo_crs.webp)
+
+Also:
+
+- Help › Performance report shows what the graphics card is doing while views move, with Copy, to send when something
+  feels slow.
+- A playing animation stutters less while imports and builds run: they leave the window a processor core and run below it.
+- Drillholes with depth ticks and a mask's range drag draw a frame faster.
+- Picking on large models stays fast when several are open.
+
+## New in 0.2.11
+
+**Slice pills stay put.** Each slice's pill has one spot on its slice. Panning or turning the view carries it with its
+slice; only a zoom that pushes it out of the view moves it, onto the part of the slice still in view, and zooming back out
+brings it home. A pill shows just its letter until the pointer is on it, and only the pill under the pointer opens.
+
+![A model's three slices with their pills: a pan carries them with the slices, a zoom in moves them onto the slices in view, and zooming out brings them home](screenshots/demo_pills.webp)
+
+## New in 0.2.10
+
+**Release notes with demo clips.** When an update is ready, the app lists each new feature with a short looping clip of
+it, what it does and where to find it; click a clip to enlarge it. An update that skips versions lists what is new in each
+of them, and the first start of a new version shows the same list as *What's new*.
+
+![What's new in 0.2.10: each feature of 0.2.10 and 0.2.9 with its clip, one enlarged and made small again](screenshots/demo_update_panel.webp)
+
+## New in 0.2.9
+
+**Relief basemaps.** Add web layer now starts on *Relief*: the ground's heights drawn by the app in the deep time view's
+sea and land colours, shaded from the north-west. *Colour heights* and *Quiet dark* colour the same heights another way.
+OpenTopoMap, Geoscience Australia's National Base Map and NASA's Blue Marble relief are new too.
+
+![The same project over Relief, Colour heights, Quiet dark, OpenTopoMap, the GA National Base Map and NASA Blue Marble relief](screenshots/demo_basemaps.webp)
+
+**Deep time's elevation as relief.** Elevation then uses the same colours and shading, and blends smoothly between
+PALEOMAP's maps as the clock moves, from Pangaea to today.
+
+![The world map from 250 million years ago to today, the land's height and the sea's depth shaded, the project's path in blue](screenshots/demo_deep_time.webp)
+
+**Link view and Link slices on every view.** Two buttons on each view's dock: Link view moves a view's camera with
+the others, and Link slices moves every model's slices together. Slice labels are now small ring chips with the slice's
+letter; point at one to see where it is.
+
+![A model's three slices with ring chips; the level slice's chip opens when it is selected and reads its elevation as it moves down](screenshots/demo_chips.webp)
+
+![Two block models in two views: a level slice dragged down in one, the other model's slice following; then both cameras turning together](screenshots/demo_links.webp)
+
+**Zone check.** New ▾ › Zone check shows the UTM zones and latitude bands on a globe, with your project placed by each
+zone of a datum, so you can see which zone puts the data in the right place, and set it in one click.
+
+![The zone check: the project's footprint placed by zones 53, 54 and 55 of GDA2020 on the globe](screenshots/demo_zones.webp)
+
+**Each view colours by its own dataset.** Show the same model by density in one view and by susceptibility in the next:
+Colour by now changes only the view you opened the settings from, and the row says which. *Use in every view* copies it
+to the rest.
+
+![One density model in two views: view 2's settings change its Colour by to the density's uncertainty, view 1 keeps density, then Use in every view](screenshots/demo_colour_by.webp)
+
+<sub>The animations on this page show invented projects. Basemaps: Terrain Tiles by Tilezen
+(registry.opendata.aws/terrain-tiles; its sources include © Commonwealth of Australia (Geoscience Australia) 2017, SRTM and
+GMTED2010 courtesy of the U.S. Geological Survey, and ETOPO1 courtesy of NOAA NCEI); map data © OpenStreetMap contributors,
+SRTM, map style © OpenTopoMap (CC BY-SA); © Commonwealth of Australia (Geoscience Australia), CC BY 4.0; NASA Blue Marble,
+served by NASA EOSDIS GIBS. Deep time: PALEOMAP plates (Scotese 2016) and PaleoDEMs (Scotese & Wright 2018), CC BY 4.0.
+Zone check land: Natural Earth (public domain).</sub>
