@@ -14,6 +14,12 @@ card's own) and, for file dialogs, a desktop portal (GNOME and KDE have one).
 Interface › Look for updates at start turns that off; Help › Check for updates… asks at once.) If it can't replace itself
 it links to the download: close it and replace the folder. Settings and projects stay.
 
+**Claude Code**: with the app open, Claude Code can drive it. The app adds itself to Claude Code's servers when it
+starts (if Claude Code is installed); start Claude Code again after that, then ask it, from any folder, to open a
+project, colour a model or take a picture of a view. Each change it makes is one undo step marked "Agent:". Settings ›
+Interface › Agent control and Connect Claude Code turn this off. `oa-cli`, beside the app, is the same tool on the
+command line.
+
 **To uninstall**, delete the folder.
 
 This is a beta: keep copies of projects you can't make again. Maps, imagery and terrain come from the internet only when

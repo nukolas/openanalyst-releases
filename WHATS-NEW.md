@@ -2,10 +2,25 @@
 
 [Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
 
+- [0.2.13](#new-in-0213): Claude Code drives the app
 - [0.2.12](#new-in-0212): smoother on slower computers; asks for a missing coordinate system
 - [0.2.11](#new-in-0211): slice pills stay put
 - [0.2.10](#new-in-0210): release notes with demo clips
 - [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.13
+
+**Claude Code drives the app.** With OpenAnalyst open, Claude Code can find it and drive it from any folder: open a
+project, run tools, colour and slice models, move views and take pictures of them, as you would. Each change it makes is
+one undo step marked "Agent:", and the status bar shows Agent while it is connected. The app adds itself to Claude
+Code's servers when it starts, if Claude Code is installed; start Claude Code again once after that. *Settings ›
+Interface › Agent control and Connect Claude Code.*
+
+Also:
+
+- `oa-cli`, the command-line tool, comes with the app (inside the app on a Mac, beside it elsewhere).
+- Agent control is on at the start: the window listens on this computer only, with a key only you can read.
+- On Windows and Linux, the update from 0.2.12 brings the app but not `oa-cli`: download this version's ZIP once.
 
 ## New in 0.2.12
 

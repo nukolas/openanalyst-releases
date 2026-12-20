@@ -7,7 +7,7 @@ in one project. It reads and writes <code>.geoh5</code> and runs on macOS, Windo
 
 <p align="center"><b><a href="https://github.com/nukolas/openanalyst-releases/releases/latest">Download the latest version</a></b>
 · Install on <a href="INSTALL-macOS.md">macOS</a>, <a href="INSTALL-Windows.md">Windows</a> or <a href="INSTALL-Linux.md">Linux</a>
-· <a href="WHATS-NEW.md">What's new in 0.2.12</a></p>
+· <a href="WHATS-NEW.md">What's new in 0.2.13</a></p>
 
 ![A tour of the app: the 3D viewer turning round drillholes, models and seismic; Studio, Torch and Flat lighting; four linked views turning together and resized; a 3D view beside a map and a section; the Geology and geophysics browser, a live geology map and a downloaded magnetics grid; the zone check on a globe; and the project's place on the plates back to 600 million years ago](screenshots/tour.webp)
 
@@ -42,6 +42,7 @@ in one project. It reads and writes <code>.geoh5</code> and runs on macOS, Windo
 | **Uncertainty** | Posterior draws of an inversion played as an animation, with spreads, probabilities and their boundaries. |
 | **Formats** | `.geoh5`, CSV, GeoTIFF, ASCII grids, shapefile, GeoPackage, GeoJSON, KML, DXF, OBJ, UBC, GOCAD, SEG-Y and QGIS projects. |
 | **Coordinates** | Imports are converted into the project's system; a project without one is asked for one. |
+| **Claude Code** | With the app open, Claude Code can drive it: open projects, run tools, style the views and take pictures of them, each change an undo step. `oa-cli` is the same on the command line. |
 
 <table>
 <tr>

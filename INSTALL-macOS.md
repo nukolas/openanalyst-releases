@@ -16,6 +16,15 @@ On a Mac managed by an employer it may be turned off; ask them.
 Interface › Look for updates at start turns that off; Help › Check for updates… asks at once.) If it can't replace itself
 it links to the download: quit, replace the app in Applications, and do steps 3 and 4 again. Settings and projects stay.
 
+**Claude Code**: with the app open, Claude Code can drive it. The app adds itself to Claude Code's servers when it
+starts (if Claude Code is installed); start Claude Code again after that, then ask it, from any folder, to open a
+project, colour a model or take a picture of a view. Each change it makes is one undo step marked "Agent:". Settings ›
+Interface › Agent control and Connect Claude Code turn this off. `oa-cli`, beside the app, is the same tool on the
+command line.
+If you downloaded the app yourself, macOS stops `oa-cli` the first time Claude Code runs it, as it stopped the app: open
+**System Settings › Privacy & Security**, press **Open Anyway** beside oa-cli, then start Claude Code again. A version the
+app updated itself to isn't stopped.
+
 **To uninstall**, move the app to the Bin.
 
 This is a beta: keep copies of projects you can't make again. Maps, imagery and terrain come from the internet only when
