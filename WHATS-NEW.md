@@ -2,11 +2,43 @@
 
 [Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
 
+- [0.2.14](#new-in-0214): remove a trend, move and edit objects, work on several layers at once, less memory
 - [0.2.13](#new-in-0213): Claude Code drives the app
 - [0.2.12](#new-in-0212): smoother on slower computers; asks for a missing coordinate system
 - [0.2.11](#new-in-0211): slice pills stay put
 - [0.2.10](#new-in-0210): release notes with demo clips
 - [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.14
+
+**Remove trend.** Turn velocities that rise with depth into an anomaly. It takes the background out of a block model,
+points, a grid or a curtain: the average at each level, a pressure law for sediments or hard rock, a polynomial along X,
+Y, Z or any direction, or a reference model or table. The views and a chart of value against depth follow each change,
+and *Apply* adds the anomaly in per cent, as a difference or as a score. *Data › Remove trend…*
+
+![An invented velocity model: the values rise with depth, the average at each depth and then a pressure law are taken out, and a fast and a slow body are left](screenshots/demo_trend.webp)
+
+**Move and edit.** Shift objects by metres, lay points and lines on a terrain, set or multiply heights, or turn them; or
+add to, multiply, limit or take the log of their values. It works on every selected object at once, blue dots show where
+they will go, and *Apply* is one undo step. *Data › Move and edit…*
+
+![A line and points at sea level laid on the terrain above them](screenshots/demo_move.webp)
+
+**Several layers at once.** Cmd-click or Shift-click several layers, then hide them, remove them from the view or delete
+them together. The right-click menu acts on all of them, not just the one under the pointer. The view's list also groups
+layers by type.
+
+Also:
+
+- Projects take less memory: 32-bit values stay 32-bit, an object goes to the graphics card when a view first shows it,
+  and undo keeps at most 1 GB of arrays (Settings › Performance).
+- Linux without a graphics driver: a project with drillholes no longer crashes the app.
+- A point kept from a map layer's card keeps its value after save and reopen.
+- A section's slice stays on its line when its model is moved.
+- Imports read more files as they come: Hartebeesthoek94, Cape and Cape's UTM zones, any ESRI name of a coordinate system,
+  longitude and latitude with none named (as WGS 84), colour TIFFs (as images) and TIFFs with each band in its own plane.
+- Drillhole imports guess common column headers, a shapefile point with no location is skipped and counted, and a
+  failed import names its file.
 
 ## New in 0.2.13
 
