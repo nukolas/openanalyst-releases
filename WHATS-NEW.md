@@ -2,12 +2,23 @@
 
 [Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
 
+- [0.2.15](#new-in-0215): settings docked beside the layer list, the Project tab folds with filters on
 - [0.2.14](#new-in-0214): remove a trend, move and edit objects, work on several layers at once, less memory
 - [0.2.13](#new-in-0213): Claude Code drives the app
 - [0.2.12](#new-in-0212): smoother on slower computers; asks for a missing coordinate system
 - [0.2.11](#new-in-0211): slice pills stay put
 - [0.2.10](#new-in-0210): release notes with demo clips
 - [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.15
+
+**Settings beside the layer list.** Double-clicking an object in a view now highlights it in the Layers panel's *In this
+view* list, with its settings docked beside the list. *Undock* moves the settings to a floating card, and *Dock* moves them
+back. The app remembers which you chose. Views in their own window and the clean view always use the card.
+
+**The Project tab folds with filters on.** Headings and folders now fold and unfold while type filters are on. Before, a
+filter held them all open. Double-clicking a folder's name folds it too, and the tab's titles, arrows and rows now match
+*In this view*. *Layers panel › Project*
 
 ## New in 0.2.14
 
