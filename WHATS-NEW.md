@@ -2,6 +2,7 @@
 
 [Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
 
+- [0.2.16](#new-in-0216): geological surveys and land cover, grid filters, watersheds, kriging, lay on and convert anything, a measuring tape
 - [0.2.15](#new-in-0215): settings docked beside the layer list, the Project tab folds with filters on
 - [0.2.14](#new-in-0214): remove a trend, move and edit objects, work on several layers at once, less memory
 - [0.2.13](#new-in-0213): Claude Code drives the app
@@ -9,6 +10,60 @@
 - [0.2.11](#new-in-0211): slice pills stay put
 - [0.2.10](#new-in-0210): release notes with demo clips
 - [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.16
+
+**Geological surveys and land cover.** Browse the layers of 36 geological surveys by country, state or province: geology,
+geophysics, geochemistry, drillholes and groundwater. Tick several and download them over one area, or add them as live
+layers. Land cover for the whole world is there too. Each layer shows its credit and licence, and says so where the
+survey's terms aren't known. *Data › Web data › Geology and geophysics… › Surveys*
+
+![The Surveys tab listing the Geological Survey of Queensland's layers, then Mount Isa's surface geology with land cover, and land cover under geological boundaries](screenshots/demo_surveys.webp)
+
+**Filter grid.** Process magnetic and gravity grids with a live preview: derivatives, tilt and other edge maps, reduction
+to the pole, upward and downward continuation, wavelength cuts and line noise. A chart shows how strong each wavelength is
+and what the filter keeps. *Source depths*, under *Data › Grids*, estimates how deep the sources are. *Right-click a grid
+layer › Filter grid…*
+
+![An invented magnetic grid reduced to the pole, cut to a band of wavelengths, and with its line noise taken out](screenshots/demo_filters.webp)
+
+**Watersheds.** Draw streams and catchments from any elevation grid: by stream reach, by sample site or as whole basins.
+Give it geochemical samples and each catchment is coloured by what its samples say. *Slope, curvature, wetness…* beside it
+makes terrain maps. *Data › Terrain › Watersheds…*
+
+![Invented stream samples on open terrain, then the catchment of each coloured by its value](screenshots/demo_sheds.webp)
+
+**Kriging and other gridding.** Make a grid or a block model from scattered values by kriging, minimum curvature or inverse
+distance. The window fits the variogram, shows it, and tests every method on places left out so you can compare them.
+*Data › Grids › Grid values…*
+
+**Lay anything on anything, and convert between objects.** Lay points, lines, surfaces, grids, pictures, drillholes and
+curtains on terrain, a surface or the top of a block model. Every kind of object now converts to every other kind that
+makes sense. *Z offset*, in a layer's Display settings, draws it above or below its data. *Right-click a layer › Lay on,
+or Convert to*
+
+**Measuring tape.** Hold T and click to set the start, turn and zoom the view, then hold T and click again to set the end.
+It shows the straight and level distances, the east, north and up parts, the bearing and the slope. *View › Measuring tape*
+
+**Query cursor.** Press Q, then click anything to see its details without selecting it: a geology unit's name, age and
+description, or a drillhole's rows at that depth. *View › Query cursor*
+
+**A new coordinate grid.** In 3D the grid lies on the terrain, or is a light box where there is none. In maps and sections
+it lies on the faces you see. Turning it off removes all of it. Right-click the dock's *Grid* button to choose a form.
+
+Also:
+
+- Projects with very large grids are much faster: 37 million cells now draw in 3 to 6 ms a frame, where they took 23 to
+  29.
+- Picking on a large lifted grid, and changing its settings, no longer freezes the app.
+- A colour range you drag on the histogram stays where you put it.
+- Vertical exaggeration belongs to the view, so everything in it is stretched alike. Hillshade has its own controls in
+  Lighting.
+- A flat geology map can be laid on terrain and follows it.
+- Several web sources download at once, and their coverage shows on a globe.
+- Points can be drawn up to 999 pixels wide.
+- Online models whose longitudes are rounded in the file, such as CSEM2, now import.
+- Ridges no longer show black specks behind them.
 
 ## New in 0.2.15
 
