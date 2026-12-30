@@ -2,6 +2,7 @@
 
 [Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
 
+- [0.2.17](#new-in-0217): structure layers with map symbols, a stereonet linked to the map
 - [0.2.16](#new-in-0216): geological surveys and land cover, grid filters, watersheds, kriging, lay on and convert anything, a measuring tape
 - [0.2.15](#new-in-0215): settings docked beside the layer list, the Project tab folds with filters on
 - [0.2.14](#new-in-0214): remove a trend, move and edit objects, work on several layers at once, less memory
@@ -10,6 +11,26 @@
 - [0.2.11](#new-in-0211): slice pills stay put
 - [0.2.10](#new-in-0210): release notes with demo clips
 - [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.17
+
+**Structure layers.** Dips and strikes are now their own kind of layer. Maps draw the standard symbol for bedding,
+overturned bedding, cleavage, faults, joints, veins and lineations, with the dip beside it, and thin them so none overlap.
+In 3D each plane is a small tilted disc and each lineation an arrow. Sections draw each reading at its apparent dip.
+*Right-click points › Make a structure layer*
+
+![Invented readings of a fold as map symbols, as tilted discs in 3D, at their apparent dips on a section, and one limb picked on the stereonet](screenshots/demo_structure.webp)
+
+**Stereonet.** Plot a structure layer on an equal-area stereonet. Draw round readings on it to pick them, and the map rings
+them; click one on the map and the net marks it. It gives the mean plane, or the fold axis where the beds are folded.
+*View › Stereonet…*
+
+**Dips and strikes from files and surveys.** A CSV, a shapefile or a survey download with dip and azimuth columns comes in
+as a structure layer. If the file doesn't say whether its azimuths are strikes or dip directions, OpenAnalyst asks.
+Victoria's structure measurements, outcrop descriptions and faults are in the Surveys list.
+
+Also: the coordinate grid reaches round everything shown; a geological model takes only the bedding from a structure layer;
+text columns in a CSV come in; and surfaces, lifted grids, lines, drillholes and models convert to structure readings.
 
 ## New in 0.2.16
 
