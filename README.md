@@ -7,7 +7,7 @@ in one project. It reads and writes <code>.geoh5</code> and runs on macOS, Windo
 
 <p align="center"><b><a href="https://github.com/nukolas/openanalyst-releases/releases/latest">Download the latest version</a></b>
 · Install on <a href="INSTALL-macOS.md">macOS</a>, <a href="INSTALL-Windows.md">Windows</a> or <a href="INSTALL-Linux.md">Linux</a>
-· <a href="WHATS-NEW.md">What's new in 0.2.17</a></p>
+· <a href="WHATS-NEW.md">What's new in 0.2.18</a></p>
 
 ![A tour of the app: the 3D viewer turning round drillholes, models and seismic; Studio, Torch and Flat lighting; four linked views turning together and resized; a 3D view beside a map and a section; the Geology and geophysics browser, a live geology map and a downloaded magnetics grid; the zone check on a globe; and the project's place on the plates back to 600 million years ago](screenshots/tour.webp)
 
@@ -38,6 +38,7 @@ in one project. It reads and writes <code>.geoh5</code> and runs on macOS, Windo
 | **Seismic** | 2D lines and 3D volumes from SEG-Y, larger than memory. Gain, clip, wiggles, slices and depth conversion. |
 | **Grids, surfaces, points** | Over 100 colour maps, lifted grids, smoothing, trend removal, moving onto a terrain, and scattered points drawn as surfaces. |
 | **Web data** | Basemaps, terrain, imagery, geological maps, magnetics, gravity, earthquakes and published 3D models from open sources, each with its licence and credit. |
+| **Spectral images** | Satellite scenes from open sources and files: a cell's spectrum, mineral maps, indices and unmixing. |
 | **Deep time** | Where the project was on the plates at any age, with plate boundaries, motion, seafloor age and the elevation of the time. |
 | **Uncertainty** | Posterior draws of an inversion played as an animation, with spreads, probabilities and their boundaries. |
 | **Formats** | `.geoh5`, CSV, GeoTIFF, ASCII grids, shapefile, GeoPackage, GeoJSON, KML, DXF, OBJ, UBC, GOCAD, SEG-Y and QGIS projects. |
@@ -57,7 +58,7 @@ in one project. It reads and writes <code>.geoh5</code> and runs on macOS, Windo
 </tr>
 </table>
 
-No account and no telemetry. The app uses the internet only for the maps and data you ask for and to look for updates,
+The app needs no account and has no telemetry; a few of the web sources ask for their own free sign-in. The app uses the internet only for the maps and data you ask for and to look for updates,
 which can be turned off. It updates itself from signed releases when you choose. An AI agent can drive the window if
 you allow it, and every change can be undone.
 

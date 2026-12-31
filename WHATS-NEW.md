@@ -2,6 +2,7 @@
 
 [Back to the overview](README.md) · [Download the latest version](https://github.com/nukolas/openanalyst-releases/releases/latest)
 
+- [0.2.18](#new-in-0218): satellite spectral images and mineral maps, geochemistry as numbers, drillholes and 3D models from surveys
 - [0.2.17](#new-in-0217): structure layers with map symbols, a stereonet linked to the map
 - [0.2.16](#new-in-0216): geological surveys and land cover, grid filters, watersheds, kriging, lay on and convert anything, a measuring tape
 - [0.2.15](#new-in-0215): settings docked beside the layer list, the Project tab folds with filters on
@@ -11,6 +12,38 @@
 - [0.2.11](#new-in-0211): slice pills stay put
 - [0.2.10](#new-in-0210): release notes with demo clips
 - [0.2.9](#new-in-029): relief basemaps, Link view and Link slices, the zone check, Colour by in each view
+
+## New in 0.2.18
+
+**Spectral images from satellites.** Search ASTER, Sentinel-2, Tanager, EMIT and Hyperion scenes over your project, and
+download one cut to the area. Australia's Barest Earth image is there too. Hyperion, EnMAP, PRISMA and DESIS files come
+from their publishers' sites: the app opens the page, then imports the file. *Data › Web data › Spectral image…*
+
+![An invented hill altered in rings: a colour picture of three bands, one cell's spectrum with the minerals it is most like, and the map of its minerals](screenshots/demo_spectral.webp)
+
+The EMIT download and the EMIT, Hyperion, EnMAP, PRISMA and DESIS imports are new and have only been tested on files we
+made, so check their results. If one goes wrong, please open an issue.
+
+**Spectrum and mineral maps.** Click a cell of a spectral image to see its spectrum, its absorptions and the minerals it is
+most like. Map minerals over the whole image, measure absorptions, take out cloud, water and plants, make mineral indices,
+and unmix cells. The spectra compared are 18 from the USGS Spectral Library. A match says which mineral is nearest; it
+isn't proof of the mineral. *Data › Spectral*
+
+**Geochemistry as numbers.** Rock, soil and stream sediment samples from geological surveys come in with a number for each
+element and its unit. Each survey's codes for not analysed and below detection are read, so they no longer look like
+assays. *Data › Web data › Geology and geophysics… › Surveys*
+
+**Drillholes, 3D models and seismic from surveys.** Survey drillholes download as drillholes, with their directions, depths
+and intervals where they are published. Published 3D models, fault networks and seismic surveys are in the lists with their
+size, licence and how much of your project they reach. Every layer a survey lists is shown, and one that can't be
+downloaded says why.
+
+**Sign in when a layer needs it.** A download that needs a free NASA Earthdata sign-in asks for it, then carries on. Your
+sign-in is kept in your computer's own password store and sent only to NASA.
+
+Also: geological models can fold a series, keep one inside a shear zone, and give a granite its mapped outline with walls
+that dip; a grid made from another goes just above it in the layer list; and downloads of survey polygons no longer lose
+features on servers that send them in no fixed order.
 
 ## New in 0.2.17
 
